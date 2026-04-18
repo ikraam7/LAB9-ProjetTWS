@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F5F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="@color/primary">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nouvel Étudiant"
+                    android:textColor="@color/white"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Veuillez remplir les informations ci-dessous"
+                    android:textColor="#CCFFFFFF"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Form Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Nom -->
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Nom de famille" />
+            <EditText
+                android:id="@+id/inputNom"
+                style="@style/InputStyle"
+                android:hint="Entrez le nom"
+                android:inputType="textCapCharacters" />
+
+            <!-- Prénom -->
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Prénom" />
+            <EditText
+                android:id="@+id/inputPrenom"
+                style="@style/InputStyle"
+                android:hint="Entrez le prénom"
+                android:inputType="textCapWords" />
+
+            <!-- Ville -->
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Ville de résidence" />
+            <Spinner
+                android:id="@+id/spinnerVille"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/spinner_bg"
+                android:entries="@array/villes"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Sexe -->
+            <TextView
+                style="@style/LabelStyle"
+                android:text="Genre" />
+            <RadioGroup
+                android:id="@+id/radioGroupGenre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radioHomme"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/radio_selector"
+                    android:button="@null"
+                    android:checked="true"
+                    android:gravity="center"
+                    android:text="Homme"
+                    android:textColor="@drawable/radio_text_selector"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/radioFemme"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/radio_selector"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="Femme"
+                    android:textColor="@drawable/radio_text_selector"
+                    android:textStyle="bold" />
+            </RadioGroup>
+
+            <!-- Bouton Ajouter -->
+            <Button
+                android:id="@+id/btnAjouter"
+                style="@style/PrimaryButtonStyle"
+                android:text="AJOUTER" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

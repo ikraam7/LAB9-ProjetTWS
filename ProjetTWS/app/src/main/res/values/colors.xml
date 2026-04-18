@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette de couleurs moderne et professionnelle -->
+    <color name="primary">#5C6BC0</color> <!-- Indigo Soft -->
+    <color name="primary_dark">#3F51B5</color>
+    <color name="secondary">#26A69A</color> <!-- Teal -->
+    <color name="background">#F8F9FD</color> <!-- Fond très clair -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#2C3E50</color> <!-- Slate Dark -->
+    <color name="text_secondary">#95A5A6</color> <!-- Grey -->
+
+    <!-- Status -->
+    <color name="error">#E74C3C</color>
+    <color name="success">#2ECC71</color>
+</resources>
